@@ -1,1 +1,3 @@
-Welcome to the resiz-o-tron wiki!
+Welcome to the resiz-o-tron manual!
+
+[[images/main_screen.png]]
