@@ -30,3 +30,6 @@ There are three settings for image resizing:
 
 ## Saving location
 The directory to save images should be specified here. The default is to create a folder on the desktop and save the images in that folder. If you specify a folder that doesn't exist, it will be created when you begin the resize.
+
+## Begin the resizing
+To begin the resizing, click the "Begin resize" button.
