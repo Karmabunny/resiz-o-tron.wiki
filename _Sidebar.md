@@ -6,4 +6,4 @@
 
 [[How files are saved]]
 <br>
-[[Supported operating systems]]
+[[System requirements]]
