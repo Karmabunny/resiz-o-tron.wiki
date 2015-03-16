@@ -1,6 +1,9 @@
-## Getting started
-[[Installation]]
-<br>[[Resizing Images]]
+## resiz-o-tron
 
-## More information
+[[Installation]]
+<br>
+[[Resizing Images]]
+
 [[How files are saved]]
+<br>
+[[Supported operating systems]]
