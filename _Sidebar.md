@@ -1,3 +1,6 @@
-##Getting started
-- [[Installation]]
-- [[Resizing Images]]
+## Getting started
+[[Installation]]
+<br>[[Resizing Images]]
+
+## More information
+[[How files are saved]]
