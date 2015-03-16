@@ -1,7 +1,3 @@
-Welcome to the resiz-o-tron manual!
-
-[[images/main_screen.png]]
-
 ## Installation
 No installation is required. Simply extract the .zip file and then run `ResizOTron.exe`.
 
