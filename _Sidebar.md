@@ -1,3 +1,3 @@
 ##Getting started
-[[Installation]]
-[[Resizing Images]]
+- [[Installation]]
+- [[Resizing Images]]
