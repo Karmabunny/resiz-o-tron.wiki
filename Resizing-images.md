@@ -1,4 +1,4 @@
-When you first open resiz-o-tron, you'll see the main screen. To resize images, you need to:
+When you first open Resiz-o-Tron, you'll see the main screen. To resize images, you need to:
 
 1. Add images to the list.
 2. Change resize settings, if required.
