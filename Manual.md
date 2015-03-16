@@ -1,13 +1,13 @@
 Welcome to the resiz-o-tron manual!
 
+[[images/main_screen.png]]
+
 ## Installation
 No installation is required. Simply extract the .zip file and then run `ResizOTron.exe`.
 
 ## Resizing images
-When you first open resiz-o-tron, you'll see the main screen:
-[[images/main_screen.png]]
+When you first open resiz-o-tron, you'll see the main screen. To resize images, you need to:
 
-To resize images, you need to:
 1. Add images to the list.
 2. Change resize settings, if required.
 3. Change output folder, if required.
